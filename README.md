@@ -72,4 +72,4 @@ app/src/main/java/com/mare/musica/
 
 ## Autor
 
-<!-- Preencha com seu nome, curso e turma. -->
+<!-- Fábio Pimentel -->
