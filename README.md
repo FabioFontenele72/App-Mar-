@@ -71,5 +71,5 @@ app/src/main/java/com/mare/musica/
 - A API do iTunes não exige chave, mas depende de internet e pode mudar ou limitar acessos.
 
 ## Autor
+Fábio Pimentel
 
-<!-- Fábio Pimentel -->
